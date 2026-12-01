@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Smriti Poudel</h1>
-<h3 align="center">Odoo Developer at  | ERP & Backend Developer from Nepal 🇳🇵</h3>
+<h3 align="center">Odoo Developer  | ERP & Backend Developer from Nepal 🇳🇵</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Odoo+Developer;Python+Developer;ERP+Developer;Docker+Enthusiast&center=true&width=500&height=45&color=A246AD">
@@ -13,7 +13,7 @@
 
 ## 👩‍💻 About Me
 
-- 🔭 I’m currently working at **** as an **Odoo Developer**.
+- 🔭 I’m currently working  as an **Odoo Developer**.
 - 🌱 I’m mastering **Advanced Odoo Development & Docker Deployment**.
 - 👯 I’m looking to collaborate on **Odoo custom modules & ERP projects**.
 - 💬 Ask me about **Odoo, Python, Laravel, & Docker**.
